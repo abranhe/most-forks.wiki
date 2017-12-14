@@ -2,7 +2,7 @@
 
 # We Fork 
 
-- [Home](https://github.com/fork-it/wiki/Home)
+- [Home](https://github.com/fork-it/wiki/)
 
 ### Help
 - [Slack](https://forkit.slack.com)
