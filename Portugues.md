@@ -2,7 +2,7 @@
 
 ### Traduções
 * [Inglês](/fork-it/weFork/wiki/)
-* [Español] (/fork-it/weFork/wiki/espanol)
+* [Español](/fork-it/weFork/wiki/espanol)
 * [Português](/fork-it/weFork/wiki/portugues)
 
 ### Socorro
